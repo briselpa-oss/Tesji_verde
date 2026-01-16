@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Árboles Maderables</title>
+
+<style>
+body{
+    background:#f5f5f5;
+    margin:40px;
+    font-family: Arial, sans-serif;
+}
+
+/* TITULO */
+h1{
+    text-align:center;
+    color:#1b5e20;
+    margin-bottom:40px;
+}
+
+/* CONTENEDOR */
+.contenedor{
+    max-width:900px;
+    margin:auto;
+}
+
+/* RECUADRO */
+.recuadro{
+    display:flex;
+    align-items:center;
+    margin:15px auto;
+    padding:15px;
+    width:600px;
+    background:#eee;
+    border-radius:20px;
+    overflow:hidden;
+
+    /* ANIMACIÓN DE TU EJEMPLO */
+    transition: width 1s ease,
+                background-color 1s ease 0.5s;
+}
+
+/* HOVER */
+.recuadro:hover{
+    width:750px;
+    background:#dcedc8;
+}
+
+/* IMAGEN */
+.recuadro img{
+    width:180px;
+    height:120px;
+    object-fit:cover;
+    border-radius:15px;
+    margin-right:15px;
+}
+
+/* TEXTO */
+.texto h3{
+    margin:0;
+    color:#2e7d32;
+}
+
+.texto p{
+    margin-top:8px;
+    font-size:14px;
+}
+
+/* BOTÓN REGRESAR */
+.back{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    padding:10px 18px;
+    background:#4CAF50;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.back:hover{
+    background:#388e3c;
+}
+
+/* RESPONSIVO */
+@media(max-width:900px){
+    .recuadro,
+    .recuadro:hover{
+        width:100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>🌳 Árboles Maderables</h1>
+
+<div class="contenedor">
+
+    <!-- AHUEHUETE -->
+    <div class="recuadro">
+        <img src="img/ahuehuete.jpg">
+        <div class="texto">
+            <h3>Ahuehuete</h3>
+            <p>
+             🌍 <strong>Origen:</strong> 
+             Es originario de México y de algunas
+             regiones de Centroamérica. Crece principalmente en zonas
+             cercanas a ríos, lagos y manantiales.<br><br>
+             🔬 <strong>Nombre científico:</strong> <em>Taxodium mucronatum</em>.<br><br>
+              🌲 <strong>Características:</strong> Árbol de gran tamaño y longevidad, puede vivir miles de años. 
+              Tiene un tronco grueso, copa amplia y raíces fuertes que le permiten crecer en suelos húmedos.
+              Su madera es resistente a la humedad y ha sido utilizada en construcciones y artesanías.
+          </p>
+        </div>
+    </div>
+</div>
+
+<button class="back"
+    onclick="window.location.href='segunda_pagina.html'">
+    ⬅ Regresar
+</button>
+
+</body>
+</html>

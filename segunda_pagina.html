@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tipos de Árboles</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 40px;
+            font-family: Arial, sans-serif;
+
+            /* FONDO CON IMAGEN */
+            background-image: url("img/fondo.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        h1 {
+            text-align: center;
+            color: #1b5e20;
+            margin-bottom: 40px;
+            background: rgba(255,255,255,0.8);
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        /* CONTENEDOR */
+        .contenedor {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        /* RECUADRO BASE */
+        .recuadro {
+            width: 220px;
+            padding: 15px;
+            border-radius: 20px;
+            background-color: #ddd;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            cursor: pointer;
+
+            /* ANIMACIÓN */
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        /* EFECTO HOVER */
+        .recuadro:hover {
+            transform: scale(1.08);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+        }
+
+        /* VARIANTE FRUTAL */
+        .recuadro.frutal {
+            background-color: #cddc39;
+            border-radius: 20px 40px 40px 20px;
+        }
+
+        /* IMÁGENES */
+        .recuadro img {
+            width: 100%;
+            border-radius: 15px;
+            margin-bottom: 10px;
+        }
+
+        .recuadro h3 {
+            margin: 10px 0;
+        }
+
+        .recuadro p {
+            font-size: 14px;
+        }
+
+        /* BOTÓN REGRESAR */
+        .back-button {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+
+            padding: 10px 20px;
+            font-size: 14px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .back-button:hover {
+            background-color: #388e3c;
+        }
+
+        /* RESPONSIVO */
+        @media (max-width: 600px) {
+            body {
+                padding: 20px;
+            }
+
+            .recuadro {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🌿 Tipos de Árboles</h1>
+
+    <div class="contenedor">
+
+        <!-- MADERABLES -->
+        <div class="recuadro"
+             onclick="window.location.href='maderables.html'">
+            <img src="img/maderables.jpg">
+            <h3>🌳 Árboles maderables</h3>
+            <p>
+                Se aprovechan por su madera para construcción
+                y muebles.
+            </p>
+        </div>
+
+        <!-- FRUTALES -->
+        <div class="recuadro frutal"
+             onclick="window.location.href='frutales.html'">
+            <img src="img/frutales.jpg">
+            <h3>🍎 Árboles frutales</h3>
+            <p>
+                Producen frutos comestibles para la alimentación.
+            </p>
+        </div>
+
+        <!-- FORESTALES -->
+        <div class="recuadro"
+             onclick="window.location.href='forestales.html'">
+            <img src="img/forestales.jpg">
+            <h3>🌲 Árboles forestales</h3>
+            <p>
+                Protegen el suelo, el agua y el medio ambiente.
+            </p>
+        </div>
+
+    </div>
+
+    <button class="back-button"
+        onclick="window.location.href='index.html'">
+        ⬅ Regresar
+    </button>
+
+</body>
+</html>

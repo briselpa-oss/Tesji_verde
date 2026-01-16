@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Árboles Frutales de México</title>
+
+<style>
+body{
+    background:#fffde7;
+    margin:40px;
+    font-family: Arial, sans-serif;
+}
+
+/* TITULO */
+h1{
+    text-align:center;
+    color:#e65100;
+    margin-bottom:40px;
+}
+
+/* CONTENEDOR */
+.contenedor{
+    max-width:900px;
+    margin:auto;
+}
+
+/* RECUADRO */
+.recuadro{
+    display:flex;
+    align-items:center;
+    margin:15px auto;
+    padding:15px;
+    width:600px;
+    background:#fff3e0;
+    border-radius:20px;
+    overflow:hidden;
+
+    transition: width 1s ease,
+                background-color 1s ease 0.5s;
+}
+
+.recuadro:hover{
+    width:780px;
+    background:#ffe0b2;
+}
+
+/* IMAGEN */
+.recuadro img{
+    width:180px;
+    height:120px;
+    object-fit:cover;
+    border-radius:15px;
+    margin-right:15px;
+}
+
+/* TEXTO */
+.texto h3{
+    margin:0;
+    color:#ef6c00;
+}
+
+.texto p{
+    margin-top:8px;
+    font-size:14px;
+}
+
+/* BOTÓN REGRESAR */
+.back{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    padding:10px 18px;
+    background:#fb8c00;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.back:hover{
+    background:#ef6c00;
+}
+
+/* RESPONSIVO */
+@media(max-width:900px){
+    .recuadro,
+    .recuadro:hover{
+        width:100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>🍎 Árboles Frutales en México</h1>
+
+<div class="contenedor">
+
+    <!-- MANZANO -->
+    <div class="recuadro">
+        <img src="img/manzana.jpg">
+        <div class="texto">
+            <h3>Manzano</h3>
+            <p>
+                🌍 <strong>Origen en México:</strong> Cultivado
+                principalmente en Chihuahua, Durango y Puebla.<br>
+                🔬 <strong>Nombre científico:</strong> <em>Malus domestica</em>.<br>
+                🍏 <strong>Características:</strong> Árbol de clima
+                templado que produce manzanas. Es uno de los
+                frutales más importantes del norte del país.
+            </p>
+        </div>
+    </div>
+
+    <!-- DURAZNO -->
+    <div class="recuadro">
+        <img src="img/durazno.jpg">
+        <div class="texto">
+            <h3>Durazno</h3>
+            <p>
+                🌍 <strong>Origen en México:</strong> Se cultiva en
+                estados como Michoacán, Estado de México y Zacatecas.<br>
+                🔬 <strong>Nombre científico:</strong> <em>Prunus persica</em>.<br>
+                🍑 <strong>Características:</strong> Produce frutos
+                dulces y jugosos, muy usados para consumo fresco
+                y conservas.
+            </p>
+        </div>
+    </div>
+
+    <!-- PERA -->
+    <div class="recuadro">
+        <img src="img/pera.jpg">
+        <div class="texto">
+            <h3>Pera</h3>
+            <p>
+                🌍 <strong>Origen en México:</strong> Cultivada en
+                Michoacán, Puebla y Veracruz.<br>
+                🔬 <strong>Nombre científico:</strong> <em>Pyrus communis</em>.<br>
+                🍐 <strong>Características:</strong> Árbol frutal de
+                clima templado que produce peras ricas en fibra
+                y agua.
+            </p>
+        </div>
+    </div>
+
+    <!-- CHABACANO -->
+    <div class="recuadro">
+        <img src="img/chavacano.jpg">
+        <div class="texto">
+            <h3>Chabacano</h3>
+            <p>
+                🌍 <strong>Origen en México:</strong> Se cultiva en
+                estados como Aguascalientes, Zacatecas y Hidalgo.<br>
+                🔬 <strong>Nombre científico:</strong> <em>Prunus armeniaca</em>.<br>
+                🍑 <strong>Características:</strong> Produce frutos
+                pequeños y dulces, utilizados en dulces y
+                mermeladas tradicionales.
+            </p>
+        </div>
+    </div>
+
+</div>
+
+<button class="back"
+    onclick="window.location.href='segunda_pagina.html'">
+    ⬅ Regresar
+</button>
+
+</body>
+</html>
